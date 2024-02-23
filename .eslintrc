@@ -1,0 +1,12 @@
+{
+  "extends": "airbnb-base",
+  "rules": {
+    "no-console": "off",
+    "no-continue": "off",
+    "no-await-in-loop": "off",
+    "no-restricted-syntax": "off",
+    "max-len": "off",
+    "comma-dangle": "off",
+    "camelcase": "off"
+  }
+}
