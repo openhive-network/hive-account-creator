@@ -1,7 +1,7 @@
 # Hive Account Creation Microservices
 This service provides a method to create new Hive accounts, allowing new users to self-register anonymously and without needing to pay a fee. _The network fee is covered by the API operator via configured creator account(s)._
 
-A basic frontend example is included.
+A basic frontend example, as seen at https://join.hive.io, is included.
 
 ## Usage Example
 
