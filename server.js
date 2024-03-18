@@ -192,8 +192,8 @@ app.use((err, req, res, next) => {
   res.json({ errorMsg: err });
 });
 
-app.post('/signup/check', async (req, res) => res.json(await checkAccountName(req.body.account)));
-app.post('/signup/confirm', (req, res) => res.json(createAccount(req.body.token, req.body.account)));
+app.post('/signup/check', async (req, res) => res.json(await checkAccountName(req.body.account.toLowerCase())));
+app.post('/signup/confirm', (req, res) => res.json(createAccount(req.body.token, req.body.account.toLowerCase())));
 
 // execution
 

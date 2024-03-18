@@ -1,6 +1,6 @@
 {
   "name": "hive-blue-onboarding",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "description": "Hive Account Creation Microservices",
   "main": "main.js",
   "scripts": {
