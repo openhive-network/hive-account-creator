@@ -77,7 +77,8 @@
                 required
                 minlength="3"
                 maxlength="16"
-                pattern="^[a-z][a-z0-9\-]+[a-z0-9](?:\.[a-z][a-z0-9\-]+[a-z0-9])*$">
+                pattern="^[a-z][a-z0-9\-]+[a-z0-9](?:\.[a-z][a-z0-9\-]+[a-z0-9])*$"
+                oninput="this.value=this.value.toLowerCase()">
               <button type="submit" class="btn button-red" id="check-avail-btn">Check Availability</button>
               <div class="alert-feedback" id="avail-feedback"></div>
           </div>
