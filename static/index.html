@@ -70,7 +70,14 @@
           </div>
           <div class="mb-3 step-1">
               <label for="account" class="form-label">Desired Account Name</label>
-              <input type="text" class="form-control" id="account" required />
+              <input
+                type="text"
+                class="form-control"
+                id="account"
+                required
+                minlength="3"
+                maxlength="16"
+                pattern="^[a-z][a-z0-9\-]+[a-z0-9](?:\.[a-z][a-z0-9\-]+[a-z0-9])*$">
               <button type="submit" class="btn button-red" id="check-avail-btn">Check Availability</button>
               <div class="alert-feedback" id="avail-feedback"></div>
           </div>
